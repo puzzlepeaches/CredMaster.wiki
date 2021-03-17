@@ -16,5 +16,8 @@ TBD, more research required (feel free to PR with notes)
 ### Example Command
 
 ```
-python3 credmaster.py --access_key <key> --secret_access_key <key> --plugin MSOL -u userfile.txt -p passfile.txt -a useragents.txt -t 5 -o outputfile -j 20 -m 10 -d 360 --passwordsperdelay 3
+python3 credmaster.py --access_key <key> --secret_access_key <key> \ 
+    --plugin MSOL \ 
+    -u userfile.txt -p passfile.txt -a useragents.txt -o outputfile \ 
+    -t 5 -j 20 -m 10 -d 360 --passwordsperdelay 3
 ```
