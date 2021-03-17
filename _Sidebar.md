@@ -9,3 +9,5 @@
 # Plugins
 
  [Okta](Okta)
+
+ [MSOL](MSOL)
