@@ -22,7 +22,7 @@
 
  [Development](Development)
 
- [Anonymity Notes](Anonymity Notes)
+ [Anonymity](Anonymity)
 
  [Credits](Credits)
 
