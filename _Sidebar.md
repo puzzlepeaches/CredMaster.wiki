@@ -14,7 +14,7 @@
 
  [O365](O365)
  
- [SonicwallVPN](SonicwallVPN)
+ [FortinetVPN](FortinetVPN)
 
  [HTTPBrute](HTTPBrute)
 
