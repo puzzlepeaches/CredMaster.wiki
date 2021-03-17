@@ -1,5 +1,3 @@
-# Credits
-
 First, shoutout to [@ustayready](https://twitter.com/ustayready) for his [CredKing](https://github.com/ustayready/CredKing) and [FireProx](https://github.com/ustayready/fireprox) tools, which form the base of this tool suite.
 
 - Mike Felch ([ustayready](https://twitter.com/ustayready)) - CredKing & FireProx
