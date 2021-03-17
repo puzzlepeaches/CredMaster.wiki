@@ -8,7 +8,7 @@ It adds two new plugins args: `--url` and `--domain`. The domain flag is optiona
 
 ### Usage Notes
 
-TBD, more research required (feel free to PR with notes). This module has not been tested to the fullest yet
+TBD, more research required (feel free to PR with notes). This module has not been tested to the fullest yet. Throttle settings depend on a per-application basis. Use your own discretion.
 
 ### Example Command
 
