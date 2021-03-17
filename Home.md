@@ -13,4 +13,4 @@ CredMaster allows you to launch a password spray via Amazon AWS passthrough prox
 * Easily add new plugins
 * Fully anonymous
 
-# [Credits](Credits)
+### [Credits](Credits)
